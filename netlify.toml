@@ -1,0 +1,19 @@
+# Netlify configuration for CSV Import Custom App
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[dev]
+  command = "npm run dev"
+  port = 8889
+  targetPort = 5174
+  autoLaunch = false
+
+# Headers required for Kontent.ai Custom App iframe embedding
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "ALLOWALL"
+    Content-Security-Policy = "frame-ancestors 'self' https://*.kontent.ai https://*.kenticocloud.com"

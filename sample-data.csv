@@ -1,0 +1,9 @@
+content_type,title,summary,effective_date,impact_level,urgency_level,description,citation_code,action_title,due_date,policy_name,policy_number,version
+citation,Regulation Z Amendment,Updates to Truth in Lending disclosure requirements,2026-03-01,,,CFPB amendments to Regulation Z affecting consumer disclosures,CFPB-2026-001,,,,,
+citation,BSA/AML Guidance Update,New guidance on anti-money laundering procedures,2026-02-15,,,Updated examination procedures for BSA/AML compliance,FFIEC-2026-002,,,,,
+regulatory_change_notice,CFPB Disclosure Rule Change,Important changes to consumer disclosure requirements effective Q2 2026,2026-04-01,high,immediate,,,,,,,,
+regulatory_change_notice,Cybersecurity Requirements Update,New cybersecurity standards for financial institutions,2026-05-01,medium,near_term,,,,,,,,
+action_plan,,,,,,,,,Review all consumer disclosure templates,2026-03-15,,,
+action_plan,,,,,,,,,Update AML training materials,2026-04-01,,,
+policy,,,,,,,,,,,Data Retention Policy,POL-001,1.0
+policy,,,,,,,,,,,Vendor Management Policy,POL-002,2.0
